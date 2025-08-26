@@ -1,0 +1,27 @@
+:root{
+    --primercolor: #4f4aa6;
+    --segundocolor: #48ca95;
+    --gris:#f7f7f7;
+}
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+@font-face{
+    font-family:poppins;
+    src: url(interface/recursos/fonts/Poppins-Regular.ttf);
+}
+@font-face{
+    font-family:poppins-bold;
+    src: url(interface/recursos/fonts/Poppins-Bold.ttf);
+}
+@font-face{
+    font-family:poppins-extrabold;
+    src: url(interface/recursos/fonts/Poppins-ExtraBold.ttf);
+}
+header{
+    background-image: url(interface/recursos/images/banner.jpg);
+    background-size: cover;
+    background-repeat:no-repeat;
+}
